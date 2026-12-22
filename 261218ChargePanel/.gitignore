@@ -1,0 +1,8 @@
+# Arduino/VS Code
+.vscode/
+*.elf
+*.bin
+build/
+
+# Local/private notes
+ジオラマステーション.txt
